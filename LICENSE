@@ -1,0 +1,116 @@
+GSystemsLab Source-Available License
+Version 1.1
+
+Copyright (c) 2026 GSystemsLab.
+
+GSL_Skill is source-available, not open source. You may read and use it
+under the terms below, but you may not redistribute it.
+
+1. Definitions
+
+"GSL_Skill" means the documentation, instructions, methodologies, source
+files, structure, and associated materials published by GSystemsLab under
+this license, in whole or in part.
+
+"Internal Use" means use by you, or by the members of a single
+organization, for its own development work. Delivering a final product to
+a client is Internal Use only if the product does not include GSL_Skill
+files or modified copies of them.
+
+"Derivative Work" means any modification of GSL_Skill, or any material
+that copies substantial portions of its text or structure.
+
+2. Ownership
+
+GSL_Skill is the intellectual property of GSystemsLab. No ownership,
+authorship, or intellectual property rights are transferred to any
+recipient under this license.
+
+3. Permitted Use
+
+Free of charge, and without individual authorization, you may:
+
+a. Access, inspect, and download GSL_Skill.
+b. Use GSL_Skill for personal purposes or Internal Use, including in
+   commercial projects.
+c. Load GSL_Skill into AI coding tools and workflows, including hosted
+   models, as context or instructions. Transmission to the provider of
+   such a tool, for the sole purpose of operating it for you, is not
+   redistribution.
+d. Modify GSL_Skill for personal purposes or Internal Use.
+
+4. AI-Generated Output
+
+Code, text, or other output that an AI tool produces while following
+GSL_Skill is not a Derivative Work, unless it reproduces substantial
+portions of GSL_Skill's text or structure. You own such output, subject
+to the rights of third parties.
+
+5. Restrictions
+
+Without prior written permission from GSystemsLab, you may not:
+
+a. Redistribute, republish, or sublicense GSL_Skill or substantial
+   portions of it.
+b. Publish or make Derivative Works publicly available.
+c. Sell, license, or commercially redistribute GSL_Skill itself.
+d. Remove or alter copyright notices or attribution.
+e. Claim authorship or ownership of GSL_Skill, or use GSystemsLab's name,
+   branding, or identity to imply affiliation or endorsement.
+
+6. Derivative Works
+
+Derivative Works made for personal purposes or Internal Use are permitted
+and remain subject to this license. Public distribution of Derivative
+Works requires prior written permission from GSystemsLab.
+
+7. Hosting Platforms
+
+If GSL_Skill is hosted on a platform such as GitHub, the platform's own
+terms may allow viewing and forking within that platform. Such platform
+features do not grant any rights beyond this license.
+
+8. Contributions
+
+If you submit contributions (issues, pull requests, suggestions) to
+GSL_Skill, you grant GSystemsLab a perpetual, worldwide, royalty-free,
+non-exclusive right to use, modify, and distribute them as part of
+GSL_Skill, and you confirm that you have the right to do so.
+
+9. Third-Party Materials
+
+This license applies only to materials owned by GSystemsLab. Third-party
+components, dependencies, and referenced materials remain subject to
+their respective licenses and terms.
+
+10. Termination
+
+If you breach this license, GSystemsLab may notify you in writing. If the
+breach is not cured within 30 days of notice, your permissions terminate
+automatically. Breaches that cannot be cured, such as unauthorized public
+redistribution, terminate your permissions immediately.
+
+Upon termination, you must cease all use and distribution of GSL_Skill
+unless authorized in writing by GSystemsLab.
+
+11. Disclaimer of Warranty
+
+GSL_Skill is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to warranties of merchantability,
+fitness for a particular purpose, and non-infringement. GSystemsLab is
+not liable for any claim, damages, or other liability arising from the
+use of GSL_Skill, to the extent permitted by applicable law.
+
+12. Governing Law
+
+This license is governed by French law. Any dispute shall be brought
+before the competent courts of Le Havre, France, unless mandatory law
+provides otherwise.
+
+13. Reservation of Rights and Contact
+
+All rights not expressly granted in this license are reserved by
+GSystemsLab. For permissions beyond this license, open a GitHub
+Discussion or contact GSystemsLab through:
+
+https://github.com/GSystemsLab
